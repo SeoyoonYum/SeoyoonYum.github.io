@@ -3,7 +3,7 @@
 body { font-family: var(--site-font-family); }
 h1, h2, h3, h4, h5, h6, button, input, select, textarea { font-family: inherit; }
 .academic-page { max-width: 930px; --home-heading: #1e344d; --home-body: #434c58; --home-muted: #626d7b; --home-rule: #e2e5e8; color: var(--home-body); }
-.about-page .home-intro { display: grid; grid-template-columns: minmax(0, 1fr) 180px; align-items: start; gap: 3rem; padding: .8rem 0 .3rem; }
+.about-page .home-intro { display: grid; grid-template-columns: minmax(0, 1fr) 216px; align-items: start; gap: 3rem; padding: .8rem 0 .3rem; }
 .about-page .post-header { margin: 0 0 1.4rem; }
 .about-page .post-title { margin: 0 0 .65rem; color: #162330; font-size: 3rem; line-height: 1.15; font-weight: 700; letter-spacing: -.035em; }
 .about-page .home-affiliation { margin: 0; color: var(--home-muted); font-size: 1.06rem; }
@@ -12,7 +12,7 @@ h1, h2, h3, h4, h5, h6, button, input, select, textarea { font-family: inherit; 
 .about-page .home-bio > p + p { margin-top: 1rem; font-size: .98rem; line-height: 1.85; }
 .about-page .home-bio > p strong { font-weight: 600; }
 .about-page .home-portrait { margin: .6rem 0 0; }
-.about-page .home-portrait img { display: block; width: 180px; height: 180px; border-radius: 0; object-fit: cover; object-position: center 35%; }
+.about-page .home-portrait img { display: block; width: 216px; height: 216px; border-radius: 0; object-fit: cover; object-position: center 35%; }
 .about-page .home-links { display: flex; align-items: center; flex-wrap: wrap; gap: .35rem .75rem; margin-top: 1.5rem; }
 .about-page .home-links span { color: #868b91; }
 .about-page section { margin-top: 3rem; padding-top: 2.4rem; border-top: 1px solid var(--home-rule); scroll-margin-top: 6rem; }
@@ -81,19 +81,19 @@ h1, h2, h3, h4, h5, h6, button, input, select, textarea { font-family: inherit; 
 .academic-page a:focus-visible { outline: 2px solid var(--global-theme-color); outline-offset: 4px; }
 #seal, #publications-heading { scroll-margin-top: 6rem; }
 @media (max-width: 700px) {
-  .about-page .home-intro { grid-template-columns: minmax(0, 1fr) 140px; gap: 1.5rem; }
-  .about-page .home-portrait img { width: 140px; height: 140px; }
+  .about-page .home-intro { grid-template-columns: minmax(0, 1fr) 168px; gap: 1.5rem; }
+  .about-page .home-portrait img { width: 168px; height: 168px; }
   .about-page .post-title { font-size: 2.4rem; }
   .about-page .home-experience-entry { grid-template-columns: 8.5rem minmax(0, 1fr); gap: 1rem; }
 }
 @media (max-width: 575px) {
   .about-page .home-education-entry { flex-direction: column; gap: .5rem; }
   .about-page .home-intro { position: relative; display: block; padding-top: 0; }
-  .about-page .post-header { min-height: 96px; padding-right: 110px; margin-bottom: 1.3rem; display: flex; flex-direction: column; justify-content: center; }
+  .about-page .post-header { min-height: 114px; padding-right: 128px; margin-bottom: 1.3rem; display: flex; flex-direction: column; justify-content: center; }
   .about-page .post-title { font-size: 2rem; }
   .about-page .home-affiliation { font-size: .9rem; line-height: 1.6; }
   .about-page .home-portrait { position: absolute; top: 0; right: 0; }
-  .about-page .home-portrait img { width: 92px; height: 92px; }
+  .about-page .home-portrait img { width: 110px; height: 110px; }
   .about-page .home-bio > p { font-size: 1rem; }
   .about-page .home-bio > p:first-of-type { font-size: 1.08rem; }
   .about-page .home-bio > p + p { font-size: .96rem; }
