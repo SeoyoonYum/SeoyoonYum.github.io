@@ -128,3 +128,24 @@ h1, h2, h3, h4, h5, h6, button, input, select, textarea { font-family: inherit; 
   .academic-page .detail-page > .post-header { padding-top: 0; padding-bottom: 1.5rem; margin-bottom: 1.8rem; }
   .academic-page .detail-page .post-title { font-size: 2rem; }
 }
+
+/* Give the al-folio bibliography room for diagrams and long venue names. */
+.about-page .home-publications .publications { margin: 0; }
+.home-publications .publications ol.bibliography li > .row {
+  display: grid;
+  grid-template-columns: minmax(0, 30%) minmax(0, 1fr);
+  gap: 1.6rem;
+  align-items: start;
+  margin: 0;
+}
+.home-publications .publications ol.bibliography li > .row > div { width: 100%; max-width: none; padding: 0; min-width: 0; }
+.home-publications .publications ol.bibliography li .abbr abbr.badge {
+  display: block; white-space: normal; line-height: 1.35; padding: .3rem .5rem;
+  background: var(--global-theme-color); color: white; margin-bottom: .6rem;
+}
+.home-publications .publications ol.bibliography li .abbr figure { margin: 0; }
+.home-publications .publications ol.bibliography li .abbr img.preview { display: block; width: 100%; max-width: 100%; height: auto; }
+@media (max-width: 575px) {
+  .home-publications .publications ol.bibliography li > .row { grid-template-columns: 1fr; gap: 1rem; }
+  .home-publications .publications ol.bibliography li > .row > .abbr { max-width: 360px; margin: auto; }
+}
