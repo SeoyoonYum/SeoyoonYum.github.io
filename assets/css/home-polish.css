@@ -141,7 +141,7 @@ h1, h2, h3, h4, h5, h6, button, input, select, textarea { font-family: inherit; 
 .home-publications .publications ol.bibliography li > .row > div { width: 100%; max-width: none; padding: 0; min-width: 0; }
 .home-publications .publications ol.bibliography li .abbr abbr.badge {
   display: block; white-space: normal; line-height: 1.35; padding: .3rem .5rem;
-  background: #6b46a1; color: white; margin-bottom: .6rem;
+  background: #c04b00; color: white; margin-bottom: .6rem;
 }
 .home-publications .publications ol.bibliography li .abbr figure { margin: 0; }
 .home-publications .publications ol.bibliography li .abbr img.preview { display: block; width: 100%; max-width: 100%; height: auto; }
