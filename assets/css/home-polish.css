@@ -7,9 +7,9 @@ h1, h2, h3, h4, h5, h6, button, input, select, textarea { font-family: inherit; 
 .about-page .post-header { margin: 0 0 1.4rem; }
 .about-page .post-title { margin: 0 0 .65rem; color: #162330; font-size: 3rem; line-height: 1.15; font-weight: 700; letter-spacing: -.035em; }
 .about-page .home-affiliation { margin: 0; color: var(--home-muted); font-size: 1.06rem; }
-.about-page .home-bio > p { color: var(--home-body); font-size: 1.08rem; line-height: 1.8; margin: 0; max-width: 39rem; }
-.about-page .home-bio > p:first-of-type { color: #26384c; font-size: 1.15rem; }
-.about-page .home-bio > p + p { margin-top: 1rem; font-size: .98rem; line-height: 1.85; }
+.about-page .home-bio > p { color: var(--home-body); font-size: 1.15rem; line-height: 1.8; margin: 0; max-width: 39rem; }
+.about-page .home-bio > p:first-of-type { color: #26384c; }
+.about-page .home-bio > p + p { margin-top: 1rem; }
 .about-page .home-bio > p strong { font-weight: 600; }
 .about-page .home-portrait { margin: .6rem 0 0; }
 .about-page .home-portrait img { display: block; width: 100%; height: auto; border-radius: 0; }
@@ -93,9 +93,7 @@ h1, h2, h3, h4, h5, h6, button, input, select, textarea { font-family: inherit; 
   .about-page .home-affiliation { font-size: .9rem; line-height: 1.6; }
   .about-page .home-portrait { position: absolute; top: 0; right: 0; }
   .about-page .home-portrait img { width: 110px; }
-  .about-page .home-bio > p { font-size: 1rem; }
-  .about-page .home-bio > p:first-of-type { font-size: 1.08rem; }
-  .about-page .home-bio > p + p { font-size: .96rem; }
+  .about-page .home-bio > p { font-size: 1.08rem; }
   .about-page .home-links { gap: .35rem .6rem; margin-top: 1rem; font-size: .95rem; }
   .about-page section { margin-top: 2rem; padding-top: 1.8rem; }
   .about-page section h2 { font-size: 1.7rem; margin-bottom: 1.5rem; }
