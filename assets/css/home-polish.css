@@ -3,7 +3,7 @@
 body { font-family: var(--site-font-family); }
 h1, h2, h3, h4, h5, h6, button, input, select, textarea { font-family: inherit; }
 .academic-page { max-width: 930px; --home-heading: #1e344d; --home-body: #434c58; --home-muted: #626d7b; --home-rule: #e2e5e8; color: var(--home-body); }
-.about-page .home-intro { display: grid; grid-template-columns: minmax(0, 1fr) min(45%, 413px); align-items: start; gap: 3rem; padding: .8rem 0 .3rem; }
+.about-page .home-intro { display: grid; grid-template-columns: minmax(0, 1fr) min(38%, 240px); align-items: start; gap: 3rem; padding: .8rem 0 .3rem; }
 .about-page .post-header { margin: 0 0 1.4rem; }
 .about-page .post-title { margin: 0 0 .65rem; color: #162330; font-size: 3rem; line-height: 1.15; font-weight: 700; letter-spacing: -.035em; }
 .about-page .home-affiliation { margin: 0; color: var(--home-muted); font-size: 1.06rem; }
