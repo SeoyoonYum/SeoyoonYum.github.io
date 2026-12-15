@@ -15,6 +15,7 @@ layout: academic
         <a href="mailto:{{ site.data.socials.email }}" aria-label="Email" title="Email"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a>
         <a href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}" aria-label="Google Scholar" title="Google Scholar"><i class="ai ai-google-scholar" aria-hidden="true"></i></a>
         <a href="https://github.com/{{ site.data.socials.github_username }}" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+        <a href="https://www.linkedin.com/in/seoyoon-yum-63b924201" aria-label="LinkedIn" title="LinkedIn"><i class="fa-brands fa-linkedin" aria-hidden="true"></i></a>
         <a href="{{ site.data.socials.cv_pdf | relative_url }}" aria-label="CV" title="CV"><i class="ai ai-cv" aria-hidden="true"></i></a>
       </nav>
     </figure>
@@ -25,7 +26,7 @@ layout: academic
     <h2 id="publications-heading">Publications</h2>
     <div class="home-publication-list publications">
       {% capture papers %}{% bibliography --group_by none --query @inproceedings --template bib %}{% endcapture %}
-      {{ papers | replace: 'src="/assets/img/publication_preview/phasegate-design.png"', 'src="/assets/img/publication_preview/phasegate-design.png?v=2"' | replace: '>NeurIPS 2026 Workshop on On-Device Intelligence</abbr>', '><strong>NeurIPS 2026 Workshop</strong></abbr>' | replace: 'http://arxiv.org/', 'https://arxiv.org/' | replace: '>Website</a>', '>Overview</a>' | replace: 'alt="phasegate-design.png"', 'alt="PhaseGate raises the retrieval cap to four during prefill and lowers it to one during decode."' }}
+      {{ papers | replace: 'src="/assets/img/publication_preview/phasegate-design.png"', 'src="/assets/img/publication_preview/phasegate-design.png?v=3"' | replace: '>NeurIPS 2026 Workshop on On-Device Intelligence</abbr>', '><strong>NeurIPS 2026 Workshop</strong></abbr>' | replace: 'http://arxiv.org/', 'https://arxiv.org/' | replace: '>Website</a>', '>Overview</a>' | replace: 'alt="phasegate-design.png"', 'alt="CPU search and GPU inference share memory on-device. PhaseGate lowers the retrieval cap from four to one at decode to meet the latency budget while maintaining high retrieval."' }}
     </div>
     <p class="home-all-work"><a href="{{ '/publications/' | relative_url }}">View publications <span aria-hidden="true">→</span></a></p>
   </section>
