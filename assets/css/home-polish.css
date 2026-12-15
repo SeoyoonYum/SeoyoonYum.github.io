@@ -12,7 +12,7 @@ h1, h2, h3, h4, h5, h6, button, input, select, textarea { font-family: inherit; 
 .about-page .home-bio > p + p { margin-top: 1rem; font-size: .98rem; line-height: 1.85; }
 .about-page .home-bio > p strong { font-weight: 600; }
 .about-page .home-portrait { margin: .6rem 0 0; }
-.about-page .home-portrait img { display: block; width: 180px; height: 180px; border-radius: 50%; object-fit: cover; object-position: center 35%; }
+.about-page .home-portrait img { display: block; width: 180px; height: 180px; border-radius: 0; object-fit: cover; object-position: center 35%; }
 .about-page .home-links { display: flex; align-items: center; flex-wrap: wrap; gap: .35rem .75rem; margin-top: 1.5rem; }
 .about-page .home-links span { color: #868b91; }
 .about-page section { margin-top: 3rem; padding-top: 2.4rem; border-top: 1px solid var(--home-rule); scroll-margin-top: 6rem; }
