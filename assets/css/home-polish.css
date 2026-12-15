@@ -149,3 +149,5 @@ h1, h2, h3, h4, h5, h6, button, input, select, textarea { font-family: inherit; 
   .home-publications .publications ol.bibliography li > .row { grid-template-columns: 1fr; gap: 1rem; }
   .home-publications .publications ol.bibliography li > .row > .abbr { max-width: 360px; margin: auto; }
 }
+
+.home-publications .publications ol.bibliography li .abbr abbr.badge strong { color: #fff !important; }

@@ -25,7 +25,7 @@ layout: academic
     <h2 id="publications-heading">Publications</h2>
     <div class="home-publication-list publications">
       {% capture papers %}{% bibliography --group_by none --query @inproceedings --template bib %}{% endcapture %}
-      {{ papers | replace: '>NeurIPS 2026 Workshop on On-Device Intelligence</abbr>', '><strong>NeurIPS 2026 Workshop</strong></abbr>' | replace: 'http://arxiv.org/', 'https://arxiv.org/' | replace: '>Website</a>', '>Overview</a>' | replace: 'alt="phasegate-design.png"', 'alt="PhaseGate raises the retrieval cap to four during prefill and lowers it to one during decode."' }}
+      {{ papers | replace: 'src="/assets/img/publication_preview/phasegate-design.png"', 'src="/assets/img/publication_preview/phasegate-design.png?v=2"' | replace: '>NeurIPS 2026 Workshop on On-Device Intelligence</abbr>', '><strong>NeurIPS 2026 Workshop</strong></abbr>' | replace: 'http://arxiv.org/', 'https://arxiv.org/' | replace: '>Website</a>', '>Overview</a>' | replace: 'alt="phasegate-design.png"', 'alt="PhaseGate raises the retrieval cap to four during prefill and lowers it to one during decode."' }}
     </div>
     <p class="home-all-work"><a href="{{ '/publications/' | relative_url }}">View publications <span aria-hidden="true">→</span></a></p>
   </section>
