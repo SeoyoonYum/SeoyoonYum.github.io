@@ -9,18 +9,15 @@ layout: academic
         <p class="home-affiliation">CS @ KAIST</p>
       </header>
       {{ content }}
-      <nav class="home-links" aria-label="Contact and profiles">
-        <a href="mailto:{{ site.data.socials.email }}">Email</a>
-        <span aria-hidden="true">/</span>
-        <a href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}">Google Scholar</a>
-        <span aria-hidden="true">/</span>
-        <a href="https://github.com/{{ site.data.socials.github_username }}">GitHub</a>
-        <span aria-hidden="true">/</span>
-        <a href="{{ site.data.socials.cv_pdf | relative_url }}">CV</a>
-      </nav>
     </div>
     <figure class="home-portrait">
       <img src="{{ '/assets/img/profile.jpg' | relative_url | bust_file_cache }}" alt="Seoyoon Yum" width="413" height="531" loading="eager">
+      <nav class="home-links" aria-label="Contact and profiles">
+        <a href="mailto:{{ site.data.socials.email }}" aria-label="Email" title="Email"><i class="fa-solid fa-envelope" aria-hidden="true"></i></a>
+        <a href="https://scholar.google.com/citations?user={{ site.data.socials.scholar_userid }}" aria-label="Google Scholar" title="Google Scholar"><i class="ai ai-google-scholar" aria-hidden="true"></i></a>
+        <a href="https://github.com/{{ site.data.socials.github_username }}" aria-label="GitHub" title="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+        <a href="{{ site.data.socials.cv_pdf | relative_url }}" aria-label="CV" title="CV"><i class="ai ai-cv" aria-hidden="true"></i></a>
+      </nav>
     </figure>
   </div>
 
